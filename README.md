@@ -1,0 +1,2 @@
+# harmonizzer
+Automatic music accompaniment
